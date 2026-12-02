@@ -22,6 +22,7 @@ The project uses Python and the following main libraries:
 - Pandas
 - NumPy
 - Matplotlib
+- SciPy
 
 All packages are listed in `requirements.txt`.
 
