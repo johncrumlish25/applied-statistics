@@ -14,6 +14,15 @@ This assessment involves applying statistical techniques using Python to analyse
 - `.gitignore` - Files and folders that should not be included in the Git repository.
 - `requirements.txt` - Python packages required for the project.
 
+## Assessment Topics
+
+The assessment covers the following statistical topics:
+
+- **Problem 1:** Exploring petal length distributions using histograms and normal distributions.
+- **Problem 2:** Investigating the correlation between petal length and petal width.
+- **Problem 3:** Comparing Iris species using hypothesis testing.
+- **Problem 4:** Exploring multiple hypothesis testing and controlling the family-wise error rate.
+
 ## Requirements
 
 The project uses Python and the following main libraries:
